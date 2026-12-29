@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b7eevs85qu14u"]
+
+[ext_resource type="Texture2D" uid="uid://c521h60u1k7mt" path="res://assets/Fox.png" id="1_q320a"]
+[ext_resource type="Script" uid="uid://dj4rbnlpvenpc" path="res://scripts/fox.gd" id="1_ufccv"]
+
+[node name="Fox" type="Node2D" unique_id=433967190]
+script = ExtResource("1_ufccv")
+
+[node name="Fox_Body" type="CharacterBody2D" parent="." unique_id=1683536191]
+
+[node name="FoxSprite" type="Sprite2D" parent="Fox_Body" unique_id=621914667]
+texture = ExtResource("1_q320a")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Fox_Body" unique_id=1201596147]
+polygon = PackedVector2Array(0, 0, 25, 4, 8, -17, 13, -40, 33, -44, 48, -38, 41, -19, 34, -19, 42, 8, 35, 19, 55, 32, 46, 37, 37, 33, 31, 46, -28, 41, -12, 25, -54, 23, -48, 13, -38, 15, -41, 4, -31, 4, -17, -7, -14, 2)

@@ -1,0 +1,11 @@
+res://scripts/fox.gd
+res://scenes/world.tscn
+res://scripts/world.gd
+res://scenes/dice.tscn
+res://scripts/dice.gd
+res://scenes/fox.tscn
+res://scripts/game_over_scene.gd
+res://scenes/game_over_scene.tscn
+res://scripts/globals.gd
+res://scenes/touchscreen.tscn
+res://scripts/touchscreen.gd

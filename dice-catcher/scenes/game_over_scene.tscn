@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://bfbx32h5wul7r"]
+
+[ext_resource type="Script" uid="uid://dfd11fydhm5ee" path="res://scripts/game_over_scene.gd" id="1_64dwf"]
+[ext_resource type="FontFile" uid="uid://dkqgadnqv26p1" path="res://TitanOne-Regular.ttf" id="2_ny7m6"]
+
+[node name="GameOverScene" type="Node2D" unique_id=1849264082]
+script = ExtResource("1_64dwf")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=96304274]
+
+[node name="Panel" type="Panel" parent="CanvasLayer" unique_id=319177105]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer/Panel" unique_id=393878428]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Panel/CenterContainer" unique_id=574174846]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Panel/CenterContainer/VBoxContainer" unique_id=1744804208]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.15540457, 0.14048296, 1)
+theme_override_fonts/font = ExtResource("2_ny7m6")
+theme_override_font_sizes/font_size = 60
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="CanvasLayer/Panel/CenterContainer/VBoxContainer" unique_id=1523426640]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ny7m6")
+theme_override_font_sizes/font_size = 40
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="Button" type="Button" parent="CanvasLayer/Panel/CenterContainer/VBoxContainer" unique_id=647670780]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("2_ny7m6")
+theme_override_font_sizes/font_size = 30

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://pyeg06r3a0oa"]
+
+[ext_resource type="Texture2D" uid="uid://defqi56qocepy" path="res://assets/leftbutton.png" id="1_c6kuc"]
+[ext_resource type="Script" uid="uid://c08civfiedpna" path="res://scripts/touchscreen.gd" id="1_mwrfd"]
+[ext_resource type="Texture2D" uid="uid://bbqd20nrbwshu" path="res://assets/rightbutton.png" id="2_mwrfd"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_e3hyu"]
+radius = 43.39
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_w7kh3"]
+radius = 43.39
+
+[node name="touchscreen" type="Node2D" unique_id=1151054464]
+script = ExtResource("1_mwrfd")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1203680749]
+
+[node name="left" type="TouchScreenButton" parent="CanvasLayer" unique_id=1511478386]
+texture_normal = ExtResource("1_c6kuc")
+shape = SubResource("CircleShape2D_e3hyu")
+action = "ui_left"
+
+[node name="right" type="TouchScreenButton" parent="CanvasLayer" unique_id=791230080]
+texture_normal = ExtResource("2_mwrfd")
+shape = SubResource("CircleShape2D_w7kh3")
+action = "ui_right"

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://b402sficj377r"]
+
+[ext_resource type="Texture2D" uid="uid://wtrtptm6su1" path="res://assets/Dice.png" id="1_27nyo"]
+[ext_resource type="Script" uid="uid://cavcyeumsj41r" path="res://scripts/dice.gd" id="1_mg5ex"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_27nyo"]
+radius = 35.0
+
+[node name="Dice" type="Node2D" unique_id=1846648891]
+script = ExtResource("1_mg5ex")
+
+[node name="Dice_Body" type="RigidBody2D" parent="." unique_id=853096926]
+mass = 0.5
+contact_monitor = true
+max_contacts_reported = 1
+
+[node name="DiceSprite" type="Sprite2D" parent="Dice_Body" unique_id=1451995796]
+texture = ExtResource("1_27nyo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Dice_Body" unique_id=1372176456]
+shape = SubResource("CircleShape2D_27nyo")
+
+[node name="VisibleOnScreenNotifier" type="VisibleOnScreenNotifier2D" parent="Dice_Body" unique_id=540214620]
+rect = Rect2(-35, -35, 70, 69)

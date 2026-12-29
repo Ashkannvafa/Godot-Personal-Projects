@@ -1,0 +1,14 @@
+TouchScreenButton
+CanvasLayer
+VBoxContainer
+CenterContainer
+Button
+Label
+Panel
+AudioStreamPlayer2D
+CollisionPolygon2D
+CollisionShape2D
+CharacterBody2D
+Sprite2D
+RigidBody2D
+VisibleOnScreenNotifier2D
